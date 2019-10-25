@@ -3,6 +3,9 @@
 
 To order the Printed Cirtuit Board (PCB). You need to download the <a href="https://github.com/TeacherFX/Classroom/blob/master/ClassroomGerber.zip">gerber file </a> and upload it to <a href="https://jlcpcb.com/quote#/?orderType=1&stencilWidth=100&stencilLength=100&stencilCounts=5&stencilLayer=2&stencilPly=1.6&steelmeshSellingPriceRecordNum=A8256537-5522-491C-965C-646F5842AEC9&purchaseNumber="> JLCPCB </a> for manufacturing.
 
+To order from JCLPCB:
+1 - Click Add your gerber file
+
 
 LCD screen - https://www.sparkfun.com/products/9051<br>
 
