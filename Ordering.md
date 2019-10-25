@@ -3,9 +3,19 @@
 
 To order the Printed Cirtuit Board (PCB). You need to download the <a href="https://github.com/TeacherFX/Classroom/blob/master/ClassroomGerber.zip">gerber file </a> and upload it to <a href="https://jlcpcb.com/quote#/?orderType=1&stencilWidth=100&stencilLength=100&stencilCounts=5&stencilLayer=2&stencilPly=1.6&steelmeshSellingPriceRecordNum=A8256537-5522-491C-965C-646F5842AEC9&purchaseNumber="> JLCPCB </a> for manufacturing.
 
-To order from JCLPCB:
+To order from JCLPCB: <br>
 1 - Click Add your gerber file
 ![](https://github.com/TeacherFX/Images/blob/master/Click%20add%20Gerber.png)
+
+2 - Click Save to cart:<br>
+
+![](https://github.com/TeacherFX/Images/blob/master/Added.PNG)
+
+3 - Create an account (it's free) or continue with Google. <br>
+
+4 - With the current selection you will be ordering 10 PCBs which is the minimum order for a price around $2-$5. <br>
+
+5 - Click Check out Securely and follow the prompts (this is the same as any online purchase)
 
 LCD screen - https://www.sparkfun.com/products/9051<br>
 
