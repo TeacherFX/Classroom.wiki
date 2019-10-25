@@ -1,5 +1,10 @@
 # Welcome to the TeacherFX Classroom wiki!
 
+There are 3 Steps required to get your kit ready to go:
+1 - Order the equipment
+2 - Assembley
+3 - Programming
+
 The equipment used in this kit are available through these links:<br>
 
 LCD screen - https://www.sparkfun.com/products/9051<br>
