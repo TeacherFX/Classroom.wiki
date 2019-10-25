@@ -1,6 +1,9 @@
 
 # The equipment used in this kit are available through these links:<br>
 
+To order the Printed Cirtuit Board (PCB). You need to download the gerber file and upload it to JLCPCB for manufacturing.
+
+
 LCD screen - https://www.sparkfun.com/products/9051<br>
 
 Temperature and Humidity Sensor - https://www.dfrobot.com/product-1102.html<br>
