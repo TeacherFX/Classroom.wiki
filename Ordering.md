@@ -5,7 +5,7 @@ To order the Printed Cirtuit Board (PCB). You need to download the <a href="http
 
 To order from JCLPCB:
 1 - Click Add your gerber file
-
+![](https://github.com/TeacherFX/Images/blob/master/Click%20add%20Gerber.png)
 
 LCD screen - https://www.sparkfun.com/products/9051<br>
 
