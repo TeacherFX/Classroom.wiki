@@ -12,3 +12,8 @@ Download the latest <a href="https://www.arduino.cc/en/main/software">Arduino ID
 ![](https://github.com/TeacherFX/Images/blob/master/Arduino%20Board%20manager%20Menu.PNG)<br><br>
 4 - Type ESP32 into the search bar and install the esp32 by Espressif Systems <br>
 ![](https://github.com/TeacherFX/Images/blob/master/Arduino%20Board%20manager%20ESP32.PNG)<br><br>
+5 - Go to <b> Tools -> Boards </b> and scroll down the list until you find FireBeetle -ESP32<br>
+![](https://github.com/TeacherFX/Images/blob/master/Arduino%20Select%20FireBeetle.png)<br><br>
+6 - Select which port your FireBeetle is on<br>
+Tip: If there are multiple options, take note of which ports are available, click out of the Tools menu (To refresh the options), unplug your Firebeetle from the computer and check the Ports again to see which port is missing, this will be the port that your Firebeetle is on.<br>
+![](https://github.com/TeacherFX/Images/blob/master/Arduino%20Port%20selection.PNG)<br><br>
