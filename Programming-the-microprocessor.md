@@ -17,3 +17,4 @@ Download the latest <a href="https://www.arduino.cc/en/main/software">Arduino ID
 6 - Select which port your FireBeetle is on<br>
 Tip: If there are multiple options, take note of which ports are available, click out of the Tools menu (To refresh the options), unplug your Firebeetle from the computer and check the Ports again to see which port is missing, this will be the port that your Firebeetle is on.<br>
 ![](https://github.com/TeacherFX/Images/blob/master/Arduino%20Port%20selection.PNG)<br><br>
+7 - Now that you have selected FireBeetle-ESP32 and your port number, you can begin programming your kit
