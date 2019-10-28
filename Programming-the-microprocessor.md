@@ -9,6 +9,6 @@ Download the latest <a href="https://www.arduino.cc/en/main/software">Arduino ID
 ![](https://github.com/TeacherFX/Images/blob/master/Arduino%20Preferences.png)
 <br>
 3 - Go to <b> Tools -> Boards Manager </b><br>
-![](https://github.com/TeacherFX/Images/blob/master/Arduino%20Board%20manager%20Menu.PNG)
+![](https://github.com/TeacherFX/Images/blob/master/Arduino%20Board%20manager%20Menu.PNG)<br>
 4 - Type ESP32 into the search bar and install the esp32 by Espressif Systems <br>
 ![](https://github.com/TeacherFX/Images/blob/master/Arduino%20Board%20manager%20ESP32.PNG)
