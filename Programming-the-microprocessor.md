@@ -5,7 +5,7 @@ Download the latest <a href="https://www.arduino.cc/en/main/software">Arduino ID
 1 - Go to <b>File -> Preferences </b><br>
 ![](https://github.com/TeacherFX/Images/blob/master/Arduino%20Preferences%20selection.png)
 <br><br>
-2 - Copy: https\://dl.espressif.com/dl/package_esp32_index.json and paste it into the Additional Boards Manager URLs <br>
+2 - Copy: <b>https\://dl.espressif.com/dl/package_esp32_index.json</b> and paste it into the Additional Boards Manager URLs <br>
 ![](https://github.com/TeacherFX/Images/blob/master/Arduino%20Preferences.png)
 <br><br>
 3 - Go to <b> Tools -> Boards Manager </b><br>
