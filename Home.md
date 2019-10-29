@@ -16,4 +16,4 @@ There are 3 Steps required to get your kit ready to go:<br>
 3 - <a href="https://github.com/TeacherFX/Classroom/wiki/Programming-the-microprocessor">Programming</a><br>
 
 #### Additional resources required:
-* Pot plant less than 15cm tall
+* Pot plant less than 15cm tall so that the sensors can be placed inside the pot while the PCB remains on the table
