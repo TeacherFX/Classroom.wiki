@@ -30,4 +30,3 @@ Potentiometer  - <a href="https://au.mouser.com/ProductDetail/BI-Technologies-TT
 1x2 Female Header Pins - https://core-electronics.com.au/0-100-2-54-mm-female-header-1x2-pin-straight.html<br>
 1x8 Female Header Pins x2 - https://core-electronics.com.au/0-100-2-54-mm-female-header-1x8-pin-straight.html<br>
 
-Click <a href="https://github.com/TeacherFX/Classroom/blob/master/main.ino"> Here </a> To get the code for this activity
