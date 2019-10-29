@@ -25,6 +25,9 @@ Soil moisture probe - https://www.dfrobot.com/product-599.html<br>
 MicroProcessor - https://www.dfrobot.com/product-1590.html<br>
 Light Dependent Resistor (LDR) - https://core-electronics.com.au/mini-photocell-8807.html<br>
 Potentiometer  - <a href="https://au.mouser.com/ProductDetail/BI-Technologies-TT-Electronics/P160KN-0QC17B10K?qs=sGAEpiMZZMtC25l1F4XBU1WvpdUcjC%2F6L3FhnOV516EmtF%252B%252B7aZUUw%3D%3D"> https://au.mouser.com/ </a><br>
-10k Ohm Resistor - <a href="https://www.jaycar.com.au/10k-ohm-0-5-watt-metal-film-resistors-pack-of-8/p/RR0596"> https://www.jaycar.com.au/</a> 
+10k Ohm Resistor - <a href="https://www.jaycar.com.au/10k-ohm-0-5-watt-metal-film-resistors-pack-of-8/p/RR0596"> https://www.jaycar.com.au/</a> <br>
+1x3 Female Header Pins x2 - https://core-electronics.com.au/0-100-2-54-mm-female-header-1x3-pin-straight.html<br>
+1x2 Female Header Pins - https://core-electronics.com.au/0-100-2-54-mm-female-header-1x2-pin-straight.html<br>
+1x8 Female Header Pins x2 - https://core-electronics.com.au/0-100-2-54-mm-female-header-1x8-pin-straight.html<br>
 
 Click <a href="https://github.com/TeacherFX/Classroom/blob/master/main.ino"> Here </a> To get the code for this activity
