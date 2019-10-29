@@ -21,4 +21,4 @@ Tip: If there are multiple options, take note of which ports are available, clic
 ![](https://github.com/TeacherFX/Images/blob/master/Arduino%20libraries%20manager%20Menu.PNG)<br><br>
 8 - Search DHT and install Version 1.2.3 of the DHT sensor library by Adafruit Version 1.2.3<br>
 ![](https://github.com/TeacherFX/Images/blob/master/Arduino%20dht%20V1.2.3.PNG)<br><br>
-
+9 - Copy and paste the code from <a href="https://github.com/TeacherFX/Classroom/blob/master/main.ino"> <b><u>Here</b></u> </a> into your sketch and save.
