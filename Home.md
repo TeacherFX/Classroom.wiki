@@ -17,3 +17,8 @@ There are 3 Steps required to get your kit ready to go:<br>
 
 #### Additional resources required:
 * Pot plant less than 15cm tall so that the sensors can be placed inside the pot while the PCB remains on the table
+
+#### Safety
+Working with electronics and water can be dangerous, _**do not**_:
+* Poor water onto a sensor 
+* Place PCB or battery pack inside the pot plant or near wet areas
