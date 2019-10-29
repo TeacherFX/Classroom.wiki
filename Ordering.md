@@ -29,4 +29,4 @@ Potentiometer  - <a href="https://au.mouser.com/ProductDetail/BI-Technologies-TT
 1x3 Female Header Pins x2 - https://core-electronics.com.au/0-100-2-54-mm-female-header-1x3-pin-straight.html<br>
 1x2 Female Header Pins - https://core-electronics.com.au/0-100-2-54-mm-female-header-1x2-pin-straight.html<br>
 1x8 Female Header Pins x2 - https://core-electronics.com.au/0-100-2-54-mm-female-header-1x8-pin-straight.html<br>
-
+4xAA Battery Holder with JST connectors - https://www.ebay.com/itm/6V-4AA-4xAA-battery-holder-with-JST-connector-for-arduino-/182204939517
