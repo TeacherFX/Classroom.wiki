@@ -19,3 +19,5 @@ The potentiometer will go across 5 holes but only the first middle and end holes
 ![](https://github.com/TeacherFX/Images/blob/master/FireBeetle%20Topside.jpg)![](https://github.com/TeacherFX/Images/blob/master/FireBeetle%20Bottom.jpg)<br><br>
 6 - Solder the Firebeetle to the PCB (Do not worry about gaps between the Firebeetle and the topside of the PCB, this is expected)<br>
 ![](https://github.com/TeacherFX/Images/blob/master/PCB%20with%20Firebeetle%20pins.jpg)
+
+## You are now ready to <a href="https://github.com/TeacherFX/Classroom/wiki/Programming-the-microprocessor"> Program your Firebeetle</a>
