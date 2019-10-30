@@ -3,7 +3,6 @@
 The classroom edition of the TeacherFX crop monitoring station measures:
 * Temperature
 * Humidity
-* Barometric Pressure
 * Soil moisture
 * Light intensity<br>
 
