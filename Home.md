@@ -19,5 +19,5 @@ There are 3 Steps required to get your kit ready to go:<br>
 
 #### Safety
 Working with electronics and water can be dangerous, _**do not**_:
-* Poor water onto a sensor 
+* Pour water onto a sensor 
 * Place PCB or battery pack inside the pot plant or near wet areas
