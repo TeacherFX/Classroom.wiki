@@ -18,20 +18,6 @@ To order from JCLPCB: <br>
 5 - Click Check out Securely and follow the prompts (this is the same as any online purchase)
 
 # The equipment used in this kit are available through these links:
-
-LCD screen - https://www.sparkfun.com/products/14074<br>
-Temperature and Humidity Sensor - https://www.dfrobot.com/product-1606.html<br>
-Soil moisture probe - https://www.dfrobot.com/product-599.html<br>
-MicroProcessor - https://www.dfrobot.com/product-1590.html<br>
-Light Dependent Resistor (LDR) - https://www.dfrobot.com/product-274.html<br>
-1x3 Female Header Pins x2 - https://core-electronics.com.au/0-100-2-54-mm-female-header-1x3-pin-straight.html<br>
-1x10 Female Header Pins - https://core-electronics.com.au/0-100-2-54-mm-female-header-1x10-pin-straight.html<br>
-1x8 Female Header Pins x2 - https://core-electronics.com.au/0-100-2-54-mm-female-header-1x8-pin-straight.html<br>
-1x4 Female Header Pins x2 - https://core-electronics.com.au/0-100-2-54-mm-female-header-1x4-pin-straight.html<br>
-1x16 Female Header Pins - https://core-electronics.com.au/0-100-2-54-mm-female-header-1x16-pin-straight.html<br>
-Alternatively, purchase 4 of the 16 Female header pins and cut accordingly.
-4xAA Battery Holder with JST connectors - https://www.ebay.com/itm/6V-4AA-4xAA-battery-holder-with-JST-connector-for-arduino-/182204939517
-
 <table>
   <tr>
     <th>Item</th>
@@ -88,4 +74,10 @@ Alternatively, purchase 4 of the 16 Female header pins and cut accordingly.
     <td>1</td>
     <td><a href="https://core-electronics.com.au/0-100-2-54-mm-female-header-1x16-pin-straight.html" target="_blank">Core-Electronics</a></td>
   </tr>
-</table>
+  <tr>
+    <td>4xAA Battery Holder with JST connectors</td>
+    <td>1</td>
+    <td><a href="https://www.ebay.com/itm/6V-4AA-4xAA-battery-holder-with-JST-connector-for-arduino-/182204939517" target="_blank">Core-Electronics</a></td>
+  </tr>
+</table><br>
+Alternatively for the Female Header Pins, purchase 4 of the 16 Female header pins and cut accordingly.
