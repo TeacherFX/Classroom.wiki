@@ -31,3 +31,41 @@ Light Dependent Resistor (LDR) - https://www.dfrobot.com/product-274.html<br>
 1x16 Female Header Pins - https://core-electronics.com.au/0-100-2-54-mm-female-header-1x16-pin-straight.html<br>
 Alternatively, purchase 4 of the 16 Female header pins and cut accordingly.
 4xAA Battery Holder with JST connectors - https://www.ebay.com/itm/6V-4AA-4xAA-battery-holder-with-JST-connector-for-arduino-/182204939517
+
+<table>
+  <tr>
+    <th>Item</th>
+    <th>Quantity</th>
+    <th>Link</th>
+  </tr>
+  <tr>
+    <td>LCD screen</td>
+    <td>1</td>
+    <td><a href="https://www.sparkfun.com/products/14074">Sparkfun</a></td>
+  </tr>
+  <tr>
+    <td>Centro comercial Moctezuma</td>
+    <td>Francisco Chang</td>
+    <td>Mexico</td>
+  </tr>
+  <tr>
+    <td>Ernst Handel</td>
+    <td>Roland Mendel</td>
+    <td>Austria</td>
+  </tr>
+  <tr>
+    <td>Island Trading</td>
+    <td>Helen Bennett</td>
+    <td>UK</td>
+  </tr>
+  <tr>
+    <td>Laughing Bacchus Winecellars</td>
+    <td>Yoshi Tannamuri</td>
+    <td>Canada</td>
+  </tr>
+  <tr>
+    <td>Magazzini Alimentari Riuniti</td>
+    <td>Giovanni Rovelli</td>
+    <td>Italy</td>
+  </tr>
+</table>
