@@ -19,14 +19,15 @@ To order from JCLPCB: <br>
 
 # The equipment used in this kit are available through these links:
 
-LCD screen - https://www.sparkfun.com/products/9051<br>
-Temperature and Humidity Sensor - https://www.dfrobot.com/product-1102.html<br>
+LCD screen - https://www.sparkfun.com/products/14074<br>
+Temperature and Humidity Sensor - https://www.dfrobot.com/product-1606.html<br>
 Soil moisture probe - https://www.dfrobot.com/product-599.html<br>
 MicroProcessor - https://www.dfrobot.com/product-1590.html<br>
-Light Dependent Resistor (LDR) - https://core-electronics.com.au/mini-photocell-8807.html<br>
-Potentiometer  - <a href="https://au.mouser.com/ProductDetail/BI-Technologies-TT-Electronics/P160KN-0QC17B10K?qs=sGAEpiMZZMtC25l1F4XBU1WvpdUcjC%2F6L3FhnOV516EmtF%252B%252B7aZUUw%3D%3D"> https://au.mouser.com/ </a><br>
-10k Ohm Resistor - <a href="https://www.jaycar.com.au/10k-ohm-0-5-watt-metal-film-resistors-pack-of-8/p/RR0596"> https://www.jaycar.com.au/</a> <br>
+Light Dependent Resistor (LDR) - https://www.dfrobot.com/product-274.html<br>
 1x3 Female Header Pins x2 - https://core-electronics.com.au/0-100-2-54-mm-female-header-1x3-pin-straight.html<br>
-1x2 Female Header Pins - https://core-electronics.com.au/0-100-2-54-mm-female-header-1x2-pin-straight.html<br>
+1x10 Female Header Pins - https://core-electronics.com.au/0-100-2-54-mm-female-header-1x10-pin-straight.html<br>
 1x8 Female Header Pins x2 - https://core-electronics.com.au/0-100-2-54-mm-female-header-1x8-pin-straight.html<br>
+1x4 Female Header Pins x2 - https://core-electronics.com.au/0-100-2-54-mm-female-header-1x4-pin-straight.html<br>
+1x16 Female Header Pins - https://core-electronics.com.au/0-100-2-54-mm-female-header-1x16-pin-straight.html<br>
+Alternatively, purchase 4 of the 16 Female header pins and cut accordingly.
 4xAA Battery Holder with JST connectors - https://www.ebay.com/itm/6V-4AA-4xAA-battery-holder-with-JST-connector-for-arduino-/182204939517
