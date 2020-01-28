@@ -75,6 +75,11 @@ To order from JCLPCB: <br>
     <td><a href="https://core-electronics.com.au/0-100-2-54-mm-female-header-1x16-pin-straight.html" target="_blank">Core-Electronics</a></td>
   </tr>
   <tr>
+    <td>Male to Male connectors</td>
+    <td>1</td>
+    <td><a href="https://core-electronics.com.au/breadboard-jumper-cables-high-quality-30-pack.html" target="_blank">Core-Electronics</a></td>
+  </tr>
+  <tr>
     <td>4xAA Battery Holder with JST connectors</td>
     <td>1</td>
     <td><a href="https://www.ebay.com/itm/6V-4AA-4xAA-battery-holder-with-JST-connector-for-arduino-/182204939517" target="_blank">Core-Electronics</a></td>
